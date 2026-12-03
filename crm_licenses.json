@@ -1,5 +1,19 @@
 {
   "revoked": [],
   "legal_alerts": [],
-  "clients": []
+  "clients": [
+    {
+      "client": "test",
+      "mids": [
+        "MLTV-ABE9-62CC-A456-BD1B"
+      ],
+      "role": "ENCARGADO",
+      "seats": 1,
+      "created": "03/12/2026 04:03",
+      "exp": "Permanente (De por vida)",
+      "exp_days": 0,
+      "key": "MLIC-eyJtaWRzIjpbIk1MVFYtQUJFOS02MkNDLUE0NTYtQkQxQiJdLCJjbGllbnQiOiJ0ZXN0IiwiZXhwIjowLCJzZWF0cyI6MSwicm9sZSI6IkVOQ0FSR0FETyIsImNyZWF0ZWQiOjE3OTYyNzA2MjQsInZlbmRvciI6IkBNb2xvdG92UGsifQ-CF311E247FFDDCFB",
+      "status": "ACTIVE"
+    }
+  ]
 }
