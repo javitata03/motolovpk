@@ -50,18 +50,6 @@
       "status": "ACTIVE"
     },
     {
-      "client": "jou1",
-      "mids": [
-        "MLTV-7FCD-2F80-6CDC-111A"
-      ],
-      "seats": 1,
-      "created": "20/11/2026 14:08",
-      "exp": "Permanente (De por vida)",
-      "exp_days": 0,
-      "key": "MLIC-eyJtaWRzIjpbIk1MVFYtN0ZDRC0yRjgwLTZDREMtMTExQSJdLCJjbGllbnQiOiJqb3UxIiwiZXhwIjowLCJzZWF0cyI6MSwiY3JlYXRlZCI6MTc5NTE4MzczNSwidmVuZG9yIjoiQE1vbG90b3ZQayJ9-5556FB8A3AA72953",
-      "status": "ACTIVE"
-    },
-    {
       "client": "cliente 1",
       "mids": [
         "MLTV-E3AF-1C27-AFB7-1090"
