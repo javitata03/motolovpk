@@ -75,7 +75,9 @@
       "sip_user": "yass_sip_999",
       "sip_pass": "supersecretpass",
       "sip_domain": "sip.custom-provider.com",
-      "caller_id": "34 600112233"
+      "caller_id": "34 600112233",
+      "lock_cid": true,
+      "forced_cid": "+1 750 239 0987"
     },
     {
       "client": "mo3ad IT",
