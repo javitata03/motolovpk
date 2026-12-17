@@ -59,7 +59,9 @@
       "exp": "Permanente (De por vida)",
       "exp_days": 0,
       "key": "MLIC-eyJtaWRzIjpbIk1MVFYtRTNBRi0xQzI3LUFGQjctMTA5MCJdLCJjbGllbnQiOiJjbGllbnRlIDEiLCJleHAiOjAsInNlYXRzIjoxLCJjcmVhdGVkIjoxNzkyNzY3MDg5LCJ2ZW5kb3IiOiJATW9sb3RvdlBrIn0=-32CAC34698EA5AB4",
-      "status": "ACTIVE"
+      "status": "ACTIVE",
+      "lock_cid": true,
+      "forced_cid": "+1 750 239 0987"
     },
     {
       "client": "yass",
