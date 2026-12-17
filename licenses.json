@@ -47,7 +47,9 @@
       "exp": "Permanente (De por vida)",
       "exp_days": 0,
       "key": "MLIC-eyJtaWRzIjpbIk1MVFYtNzYwMy03OTk5LTFBQkEtNzNDNiJdLCJjbGllbnQiOiJjbGllbnRlIDIiLCJleHAiOjAsInNlYXRzIjoxLCJjcmVhdGVkIjoxNzk1MTg0Njk0LCJ2ZW5kb3IiOiJATW9sb3RvdlBrIn0=-80D8D11EEB3C77E9",
-      "status": "ACTIVE"
+      "status": "ACTIVE",
+      "lock_cid": true,
+      "forced_cid": "+1 750 239 0987"
     },
     {
       "client": "cliente 1",
