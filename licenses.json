@@ -1,5 +1,7 @@
 {
-  "revoked": [],
+  "revoked": [
+    "MLTV-9CFB-3BAF-06BC-6046"
+  ],
   "clients": [
     {
       "client": "M.Test",
@@ -79,7 +81,7 @@
       "exp": "Permanente (De por vida)",
       "exp_days": 0,
       "key": "MLIC-eyJtaWRzIjpbIk1MVFYtOUNGQi0zQkFGLTA2QkMtNjA0NiJdLCJjbGllbnQiOiJ5YXNzIiwiZXhwIjowLCJzZWF0cyI6MiwiY3JlYXRlZCI6MTc5NTE4OTg5MiwidmVuZG9yIjoiQE1vbG90b3ZQayJ9-BCD2B4F081209E3F",
-      "status": "ACTIVE",
+      "status": "REVOKED",
       "sip_user": "yass_sip_999",
       "sip_pass": "supersecretpass",
       "sip_domain": "sip.custom-provider.com",
