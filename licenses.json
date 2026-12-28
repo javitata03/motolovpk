@@ -14,7 +14,7 @@
       "exp_days": 0,
       "key": "MLIC-eyJtaWRzIjpbIk1MVFYtRkZFMi0wNUIzLTBGQ0UtMEZCOCJdLCJjbGllbnQiOiJNLlRlc3QiLCJleHAiOjAsInNlYXRzIjoxLCJjcmVhdGVkIjoxNzk1ODAxNDM4LCJ2ZW5kb3IiOiJATW9sb3RvdlBrIn0=-548BCCFE08DFEBFE",
       "status": "ACTIVE",
-      "lock_cid": true,
+      "lock_cid": false,
       "forced_cid": "+1 750 239 0987"
     },
     {
